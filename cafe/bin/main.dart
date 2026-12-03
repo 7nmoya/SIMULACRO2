@@ -1,4 +1,4 @@
-import 'dart:io'; // Required to capture user keyboard input via stdin
+import 'dart:io'; // Required to capture user keyboard input via stdin 
 import 'package:cafe_manager/src/internal.dart';
 import 'package:cafe_manager/src/constants.dart';
 
